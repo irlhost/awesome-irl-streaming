@@ -13,6 +13,7 @@ IRL streaming means going live outside — on the street, at events, traveling, 
 - [Streaming Apps](#streaming-apps)
 - [Hardware Encoders](#hardware-encoders)
 - [Scene Switching](#scene-switching)
+- [Overlays](#overlays)
 - [Guides & Tutorials](#guides--tutorials)
 - [Communities](#communities)
 
@@ -65,6 +66,13 @@ Setup guides: [Moblin + IRLHost](https://irlhost.gg/blog/how-to-setup-srtla-mobl
 ## Scene Switching
 
 - [NOALBS](https://github.com/NOALBS/nginx-obs-automatic-low-bitrate-switching) — Automatic OBS scene switching on bitrate drop. Pre-configured on every IRLHost server.
+
+---
+
+## Overlays
+
+- [Layrs](https://layrs.tv) — Free overlay editor for Twitch and Kick: chat, alerts, goals and a BRB screen as one browser source link, which your mods can edit live while you're out. Made by the IRLHost team.
+- [Set up a BRB scene for IRL streams](https://layrs.tv/guides/irl-brb-scene) — A "Be right back" screen with chat and a goal for when the signal drops.
 
 ---
 
