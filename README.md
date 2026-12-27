@@ -66,6 +66,7 @@ Setup guides: [Moblin + IRLHost](https://irlhost.gg/blog/how-to-setup-srtla-mobl
 ## Scene Switching
 
 - [NOALBS](https://github.com/NOALBS/nginx-obs-automatic-low-bitrate-switching) — Automatic OBS scene switching on bitrate drop. Pre-configured on every IRLHost server.
+- [StreamKit](https://github.com/saftman/streamkit) - Open-source, local-first IRL/OBS toolkit (MIT, alpha): stream-drop watchdog, BRB scene collections, ingest parsing/masking, and MediaMTX relay config generation.
 
 ---
 
